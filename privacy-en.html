@@ -15,7 +15,7 @@
     <p class="date">Effective from 21 December 2026</p>
   </header>
 
-  <p class="note">In short: Stack Pup never asks for your name, email or location. If you use Google Play Games, the game signs you in automatically and keeps a copy of your progress in the cloud (Unity), so it is not lost when you change phones. Without signing in, your progress stays only on your phone. Google also processes data for ads (personalised only with your consent) and for purchases through Google Play.</p>
+  <p class="note">In short: Stack Pup never asks for your name, email or location. If you use Google Play Games, the game signs you in automatically and keeps a copy of your progress in the cloud (Unity), so it is not lost when you change phones. Without signing in, your progress stays only on your phone. Google also processes data for ads (personalised only with your consent), for purchases through Google Play, and for game statistics and crash reports (Firebase), which do not use the advertising ID.</p>
 
   <h2>1. Who is responsible for your data</h2>
   <p>The data controller is Barkberry Games, the developer of Stack Pup. Contact: <a href="mailto:barkberrygames@gmail.com">barkberrygames@gmail.com</a>.</p>
@@ -27,7 +27,7 @@
   <ul>
     <li><strong>Game progress:</strong> finished levels, stars, gold, boosters, rewards and settings (language, sound, vibration).</li>
     <li><strong>Purchases:</strong> the numbers of your latest Google Play orders, so the same purchase is never counted twice.</li>
-    <li><strong>Game event log:</strong> for example starting or finishing a level, using a booster, watching an ad. It helps us improve the game, has a size limit and is never sent anywhere.</li>
+    <li><strong>Game event log:</strong> for example starting or finishing a level, using a booster, watching an ad. It helps us improve the game and has a size limit. Most of these events also go to the game statistics described in section 5.</li>
   </ul>
   <p>This data is removed when you uninstall the game. If Android backup is on, the system may store it in the backup on your Google account and restore it after a reinstall. Google manages that backup according to your phone's settings.</p>
 
@@ -39,9 +39,19 @@
     <li><strong>Unity</strong> (the Unity Authentication and Unity Cloud Save services, working on our behalf) turns that code into a player ID and keeps a copy of your progress: the same data as in section 3 (levels, stars, gold, boosters, rewards, settings, order numbers) and a random game ID. In doing so Unity receives your IP address and basic device information. More: <a href="https://unity.com/legal/privacy-policy">Unity's privacy policy</a>.</li>
   </ul>
   <p>The game sends the save a few seconds after your progress changes. If you install the game on another phone with the same Play Games profile, your progress comes back. Purchases made on the other phone are not lost. In the Unity dashboard we see the game save linked to a player ID. We do not see your email address or your Google account name.</p>
-  <p>We keep the save while you play, or until you ask us to delete it (section 11). Without signing in the game works the same, and your progress stays only on your phone.</p>
+  <p>We keep the save while you play, or until you ask us to delete it (section 12). Without signing in the game works the same, and your progress stays only on your phone.</p>
 
-  <h2>5. Ads (Google AdMob)</h2>
+  <h2>5. Game statistics and crash reports (Google Firebase)</h2>
+  <p>To learn which levels are too hard, where players stop and what breaks, the game uses Google Analytics for Firebase and Firebase Crashlytics (with Google working on our behalf). They receive:</p>
+  <ul>
+    <li><strong>game events:</strong> for example starting, winning and losing a level, using a booster, gold spent, ads watched, play time;</li>
+    <li><strong>a random installation ID</strong> created by Firebase (not the advertising ID);</li>
+    <li><strong>device and app information:</strong> model, operating system, language, game version and the country or region derived from your IP address (Google does not store the IP address itself in the statistics);</li>
+    <li><strong>crash reports:</strong> the state of the game and device when an error happens (for example the error trace, free memory, screen orientation).</li>
+  </ul>
+  <p>The statistics do not use the advertising ID and are not used to personalise ads. We only see them in aggregate and do not link them to your Play Games profile. We keep statistics for up to 14 months and crash reports for up to 90 days. More: <a href="https://firebase.google.com/support/privacy">privacy in Firebase</a>.</p>
+
+  <h2>6. Ads (Google AdMob)</h2>
   <p>The game is funded by ads: between levels, and rewarded ads you choose to watch, for example for extra gold or a second chance. They are served by Google AdMob. For ads, Google may process:</p>
   <ul>
     <li>your device's advertising ID,</li>
@@ -49,34 +59,35 @@
     <li>device and app information (model, operating system, language),</li>
     <li>information about ad views and clicks.</li>
   </ul>
-  <p>In the European Economic Area, the United Kingdom and Switzerland the game asks for your consent on first start (a Google form). Personalised ads are shown only with your consent. Without it, Google shows non-personalised ads, using the data needed to serve and count them and to prevent fraud. You can change your choice at any time in the game: <em>Settings → Ad privacy</em>.</p>
+  <p>In the European Economic Area, the United Kingdom and Switzerland the game asks for your consent on first start (a Google form). Personalised ads are shown only with your consent. Without it, Google shows non-personalised ads, using the data needed to serve and count them and to prevent fraud. You can change your choice at any time in the game: <em>Settings → Ad consent</em>.</p>
   <p>The "No ads" purchase turns off the ads between levels. Rewarded ads you start yourself stay available.</p>
   <p>More: <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>. You can reset or delete your advertising ID in Android settings.</p>
 
-  <h2>6. In-game purchases</h2>
+  <h2>7. In-game purchases</h2>
   <p>Purchases (such as "No ads" or gold packs) are handled by Google Play. You pay in Google Play and we never see your payment details. The game only learns which product was bought and the order number, so it can hand out the purchase. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 
-  <h2>7. Game engine</h2>
+  <h2>8. Game engine</h2>
   <p>The game is made with the Unity engine. When the game starts, Unity Technologies may receive basic, anonymous technical data about the device (such as model, system version and hardware details). More: <a href="https://unity.com/legal/privacy-policy">Unity's privacy policy</a>.</p>
 
-  <h2>8. Legal bases</h2>
+  <h2>9. Legal bases</h2>
   <ul>
     <li>personalised ads: your consent (Art. 6(1)(a) GDPR),</li>
+    <li>game statistics and crash reports: our legitimate interest in improving the game and fixing errors (Art. 6(1)(f) GDPR),</li>
     <li>non-personalised ads and fraud prevention: our legitimate interest in keeping the game free (Art. 6(1)(f) GDPR),</li>
     <li>purchases, sign-in and the cloud save: performance of a contract, that is providing the game and the features you use (Art. 6(1)(b) GDPR).</li>
   </ul>
 
-  <h2>9. Transfers outside the EEA</h2>
+  <h2>10. Transfers outside the EEA</h2>
   <p>Google and Unity may also process data outside the European Economic Area, including in the USA, under GDPR-compliant safeguards (such as standard contractual clauses or the EU-U.S. Data Privacy Framework).</p>
 
-  <h2>10. Children</h2>
+  <h2>11. Children</h2>
   <p>Stack Pup is meant for adults and is not directed at children under 16. We do not knowingly collect children's data. If you believe a child has given us data, please write to us.</p>
 
-  <h2>11. Your rights</h2>
+  <h2>12. Your rights</h2>
   <p>You have the right to access, correct and delete your data, to restrict or object to its processing, to data portability, and to withdraw your consent at any time (without affecting earlier processing). You can remove the data on your phone by clearing the game's data or uninstalling it. You control ad data in the game and in your Google settings. You can delete your cloud save and player account in the game (<em>Settings → Delete cloud data</em>) or by asking us: <a href="delete-account-en.html">how to delete your account and data</a>. You can also delete your Play Games profile and its data for this game in the Google Play Games app or settings. For anything else, write to <a href="mailto:barkberrygames@gmail.com">barkberrygames@gmail.com</a>. You may also complain to a data protection authority, in Poland the President of the Personal Data Protection Office (<a href="https://uodo.gov.pl/en">uodo.gov.pl</a>).</p>
 
-  <h2>12. Changes</h2>
-  <p>If the game starts using new services (for example crash reports), we will update this policy and the date at the top of this page.</p>
+  <h2>13. Changes</h2>
+  <p>If the game starts using new services, we will update this policy and the date at the top of this page.</p>
 
   <footer>Barkberry Games · <a href="mailto:barkberrygames@gmail.com">barkberrygames@gmail.com</a></footer>
 </main>

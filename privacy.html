@@ -15,7 +15,7 @@
     <p class="date">Obowiązuje od 21 grudnia 2026 r.</p>
   </header>
 
-  <p class="note">W skrócie: Stack Pup nie prosi o imię, e-mail ani lokalizację. Jeśli korzystasz z Gier Google Play, gra loguje Cię automatycznie i zapisuje kopię Twojego postępu w chmurze (Unity), żeby nie przepadł przy zmianie telefonu. Bez logowania postęp zostaje tylko na telefonie. Dane przetwarza też Google: przy reklamach (spersonalizowanych tylko za Twoją zgodą) i przy zakupach w Google Play.</p>
+  <p class="note">W skrócie: Stack Pup nie prosi o imię, e-mail ani lokalizację. Jeśli korzystasz z Gier Google Play, gra loguje Cię automatycznie i zapisuje kopię Twojego postępu w chmurze (Unity), żeby nie przepadł przy zmianie telefonu. Bez logowania postęp zostaje tylko na telefonie. Dane przetwarza też Google: przy reklamach (spersonalizowanych tylko za Twoją zgodą), przy zakupach w Google Play oraz w statystykach gry i raportach o błędach (Firebase), które nie korzystają z identyfikatora reklamowego.</p>
 
   <h2>1. Kto odpowiada za Twoje dane</h2>
   <p>Administratorem danych jest Barkberry Games, twórca gry Stack Pup. Kontakt: <a href="mailto:barkberrygames@gmail.com">barkberrygames@gmail.com</a>.</p>
@@ -27,7 +27,7 @@
   <ul>
     <li><strong>Postęp w grze:</strong> ukończone poziomy, gwiazdki, złoto, boostery, nagrody i ustawienia (język, dźwięk, wibracje).</li>
     <li><strong>Zakupy:</strong> numery ostatnich zamówień z Google Play, żeby ten sam zakup nie został zaliczony dwa razy.</li>
-    <li><strong>Dziennik zdarzeń gry:</strong> np. rozpoczęcie i ukończenie poziomu, użycie boostera, obejrzenie reklamy. Służy do poprawiania gry, ma ograniczony rozmiar i nie jest nigdzie wysyłany.</li>
+    <li><strong>Dziennik zdarzeń gry:</strong> np. rozpoczęcie i ukończenie poziomu, użycie boostera, obejrzenie reklamy. Służy do poprawiania gry i ma ograniczony rozmiar. Większość tych zdarzeń trafia też do statystyk gry opisanych w punkcie 5.</li>
   </ul>
   <p>Te dane znikają po odinstalowaniu gry. Jeśli masz włączoną kopię zapasową Androida, system może zapisać je w kopii na Twoim koncie Google i przywrócić po ponownej instalacji. Tą kopią zarządza Google według ustawień Twojego telefonu.</p>
 
@@ -39,9 +39,19 @@
     <li><strong>Unity</strong> (usługi Unity Authentication i Unity Cloud Save, działające na nasze zlecenie) zamienia ten kod na identyfikator gracza i przechowuje kopię Twojego postępu: te same dane co w punkcie 3 (poziomy, gwiazdki, złoto, boostery, nagrody, ustawienia, numery zamówień) oraz losowy identyfikator gry. Unity otrzymuje przy tym adres IP i podstawowe dane o urządzeniu. Więcej: <a href="https://unity.com/legal/privacy-policy">polityka prywatności Unity</a>.</li>
   </ul>
   <p>Gra wysyła zapis kilka sekund po każdej zmianie postępu. Gdy zainstalujesz grę na innym telefonie z tym samym profilem Gier Play, postęp wróci. Zakupy z drugiego telefonu nie przepadną. My widzimy w panelu Unity zapis gry przypisany do identyfikatora gracza. Nie widzimy Twojego adresu e-mail ani nazwy konta Google.</p>
-  <p>Zapis przechowujemy, dopóki korzystasz z gry, albo do Twojej prośby o usunięcie (punkt 11). Bez logowania gra działa tak samo, a postęp zostaje tylko na telefonie.</p>
+  <p>Zapis przechowujemy, dopóki korzystasz z gry, albo do Twojej prośby o usunięcie (punkt 12). Bez logowania gra działa tak samo, a postęp zostaje tylko na telefonie.</p>
 
-  <h2>5. Reklamy (Google AdMob)</h2>
+  <h2>5. Statystyki gry i raporty o błędach (Google Firebase)</h2>
+  <p>Żeby wiedzieć, które poziomy są za trudne, gdzie gracze kończą grę i co się psuje, gra korzysta z usług Google Analytics dla Firebase i Firebase Crashlytics (Google działa tu na nasze zlecenie). Trafiają tam:</p>
+  <ul>
+    <li><strong>zdarzenia z gry:</strong> np. rozpoczęcie, wygrana i przegrana poziomu, użycie boostera, wydane złoto, obejrzana reklama, czas gry;</li>
+    <li><strong>losowy identyfikator instalacji</strong> nadany przez Firebase (nie jest to identyfikator reklamowy);</li>
+    <li><strong>informacje o urządzeniu i aplikacji:</strong> model, system, język, wersja gry oraz kraj lub region ustalony na podstawie adresu IP (samego adresu IP Google nie zapisuje w statystykach);</li>
+    <li><strong>raporty o awariach:</strong> stan gry i urządzenia w chwili błędu (np. ślad błędu, wolna pamięć, orientacja ekranu).</li>
+  </ul>
+  <p>Statystyki nie korzystają z identyfikatora reklamowego i nie służą do personalizacji reklam. Widzimy je tylko w postaci zbiorczej i nie łączymy z Twoim profilem Gier Play. Statystyki przechowujemy do 14 miesięcy, raporty o awariach do 90 dni. Więcej: <a href="https://firebase.google.com/support/privacy">prywatność w Firebase</a>.</p>
+
+  <h2>6. Reklamy (Google AdMob)</h2>
   <p>Grę utrzymują reklamy: między poziomami oraz reklamy z nagrodą, które oglądasz sam, np. po dodatkowe złoto albo drugą szansę. Wyświetla je Google AdMob. Przy reklamach Google może przetwarzać:</p>
   <ul>
     <li>identyfikator reklamowy urządzenia,</li>
@@ -49,34 +59,35 @@
     <li>informacje o urządzeniu i aplikacji (model, system, język),</li>
     <li>informacje o wyświetleniach i kliknięciach reklam.</li>
   </ul>
-  <p>W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii przy pierwszym uruchomieniu gra pyta o zgodę (formularz Google). Reklamy spersonalizowane pokazujemy tylko za Twoją zgodą. Bez niej Google pokazuje reklamy niespersonalizowane, korzystając z danych potrzebnych do ich wyświetlenia, zliczania i ochrony przed oszustwami. Swój wybór zmienisz w każdej chwili w grze: <em>Ustawienia → Prywatność reklam</em>.</p>
+  <p>W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii przy pierwszym uruchomieniu gra pyta o zgodę (formularz Google). Reklamy spersonalizowane pokazujemy tylko za Twoją zgodą. Bez niej Google pokazuje reklamy niespersonalizowane, korzystając z danych potrzebnych do ich wyświetlenia, zliczania i ochrony przed oszustwami. Swój wybór zmienisz w każdej chwili w grze: <em>Ustawienia → Zgoda na reklamy</em>.</p>
   <p>Zakup „Bez reklam” wyłącza reklamy między poziomami. Reklamy z nagrodą, które włączasz sam, pozostają dostępne.</p>
   <p>Więcej: <a href="https://policies.google.com/technologies/ads?hl=pl">jak Google wykorzystuje dane w reklamach</a> i <a href="https://policies.google.com/privacy?hl=pl">polityka prywatności Google</a>. Identyfikator reklamowy możesz zresetować lub usunąć w ustawieniach Androida.</p>
 
-  <h2>6. Zakupy w grze</h2>
+  <h2>7. Zakupy w grze</h2>
   <p>Zakupy (np. „Bez reklam”, pakiety złota) obsługuje Google Play. Płacisz w Google Play, a my nie widzimy Twoich danych płatniczych. Gra dostaje tylko informację, który produkt kupiono, i numer zamówienia, żeby przyznać zakup. Zasady Google Play opisuje <a href="https://policies.google.com/privacy?hl=pl">polityka prywatności Google</a>.</p>
 
-  <h2>7. Silnik gry</h2>
+  <h2>8. Silnik gry</h2>
   <p>Gra powstała w silniku Unity. Przy uruchomieniu Unity Technologies może otrzymywać podstawowe, anonimowe dane techniczne o urządzeniu (np. model, wersja systemu, parametry sprzętu). Więcej: <a href="https://unity.com/legal/privacy-policy">polityka prywatności Unity</a>.</p>
 
-  <h2>8. Podstawy prawne</h2>
+  <h2>9. Podstawy prawne</h2>
   <ul>
     <li>reklamy spersonalizowane: Twoja zgoda (art. 6 ust. 1 lit. a RODO),</li>
+    <li>statystyki gry i raporty o błędach: nasz prawnie uzasadniony interes w poprawianiu gry i usuwaniu błędów (art. 6 ust. 1 lit. f RODO),</li>
     <li>reklamy niespersonalizowane i ochrona przed nadużyciami: nasz prawnie uzasadniony interes w utrzymaniu darmowej gry (art. 6 ust. 1 lit. f RODO),</li>
     <li>zakupy oraz logowanie i zapis postępu w chmurze: wykonanie umowy, czyli dostarczenie gry i funkcji, z których korzystasz (art. 6 ust. 1 lit. b RODO).</li>
   </ul>
 
-  <h2>9. Przekazywanie danych poza EOG</h2>
+  <h2>10. Przekazywanie danych poza EOG</h2>
   <p>Google i Unity mogą przetwarzać dane także poza Europejskim Obszarem Gospodarczym, m.in. w USA, na podstawie mechanizmów zgodnych z RODO (np. standardowych klauzul umownych lub programu EU-U.S. Data Privacy Framework).</p>
 
-  <h2>10. Dzieci</h2>
+  <h2>11. Dzieci</h2>
   <p>Stack Pup jest przeznaczona dla dorosłych i nie jest kierowana do dzieci poniżej 16 lat. Świadomie nie zbieramy danych dzieci. Jeśli uważasz, że dziecko przekazało nam dane, napisz do nas.</p>
 
-  <h2>11. Twoje prawa</h2>
+  <h2>12. Twoje prawa</h2>
   <p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia, sprzeciwu oraz do cofnięcia zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Dane na telefonie usuniesz, czyszcząc dane gry lub ją odinstalowując. Dane reklamowe kontrolujesz w grze i w ustawieniach Google. Zapis w chmurze i konto gracza usuniesz w grze (<em>Ustawienia → Usuń dane z chmury</em>) albo prosząc nas o to: <a href="delete-account.html">jak usunąć konto i dane</a>. Profil Gier Play i jego dane dla tej gry usuniesz też w aplikacji lub ustawieniach Gier Google Play. W każdej sprawie możesz napisać na <a href="mailto:barkberrygames@gmail.com">barkberrygames@gmail.com</a>. Przysługuje Ci też skarga do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 
-  <h2>12. Zmiany</h2>
-  <p>Jeśli gra zacznie korzystać z nowych usług (np. raportów o błędach), zaktualizujemy tę politykę i zmienimy datę na górze strony.</p>
+  <h2>13. Zmiany</h2>
+  <p>Jeśli gra zacznie korzystać z nowych usług, zaktualizujemy tę politykę i zmienimy datę na górze strony.</p>
 
   <footer>Barkberry Games · <a href="mailto:barkberrygames@gmail.com">barkberrygames@gmail.com</a></footer>
 </main>
